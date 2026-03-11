@@ -1,0 +1,27 @@
+# Java
+backend/target/
+*.class
+*.jar
+*.log
+
+# Maven
+.mvn/repository/
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment
+.env
+.env.local
+!.env.example
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Docker
+pgdata/

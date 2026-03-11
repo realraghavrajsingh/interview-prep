@@ -1,0 +1,15 @@
+package com.interviewprep.dto;
+
+import com.interviewprep.entity.User;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+
+@Data @AllArgsConstructor @Builder
+public class AuthResponse {
+    private String token;
+    private Long userId;
+    private String name;
+    private String email;
+    private User.Role role;
+}
